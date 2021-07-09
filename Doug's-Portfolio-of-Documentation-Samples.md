@@ -4,3 +4,5 @@ Here is my documentation.
 
 | column 1 | column 2 | column 3 |
 --- | --- | ---
+
+![Screenshot with text that reads "This is my screenshot"](https://github.com/Doug-Phillips/user-assistance/blob/main/Screen%20Shot%202021-07-09%20at%203.21.48%20PM.png)
